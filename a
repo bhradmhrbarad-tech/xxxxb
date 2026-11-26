@@ -1,0 +1,1 @@
+n1=list(list(int(input("namber(1/5)"))))
